@@ -4,7 +4,8 @@
 
 Quantum neural networks can be large, with many parameters and gates that contribute little to a given measured output. **CohCut is an open-source toolkit that decides, before any training, which trainable phases and which two-qubit gates of a U(1)-equivariant brickwork circuit can be removed**, from a classical description of the circuit, the readout, the initialisation prior and, optionally, a noise channel. Its instrument is the gradient-mode kernel, the matrix of gradient correlations averaged over initialisations and over Haar-random inputs. The toolkit separates what can be removed exactly from what can only be removed approximately, and it reports where compression stops being safe.
 
-![Figure 1](Results/figures/Figure1.png)
+<img width="2715" height="1833" alt="Figure1" src="https://github.com/user-attachments/assets/ae5c743b-a490-44bc-a775-cc83dafa0408" />
+
 
 ## What does this show?
 
